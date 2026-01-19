@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+litellm
+
+# Optional extras for proxy features: pip install 'litellm[proxy]'
+# See: https://github.com/BerriAI/litellm and https://docs.litellm.ai/docs/ for details

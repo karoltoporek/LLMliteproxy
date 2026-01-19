@@ -1,0 +1,38 @@
+# LiteLLM Proxy config for GitHub Copilot
+# 7 models verified as working on this account
+
+model_list:
+  # OpenAI GPT models
+  - model_name: copilot-gpt-4
+    litellm_params:
+      model: github_copilot/gpt-4
+  - model_name: copilot-gpt-4o
+    litellm_params:
+      model: github_copilot/gpt-4o
+  - model_name: copilot-gpt-4.1
+    litellm_params:
+      model: github_copilot/gpt-4.1
+  - model_name: copilot-gpt-3.5-turbo
+    litellm_params:
+      model: github_copilot/gpt-3.5-turbo
+  - model_name: copilot-gpt-5-mini
+    litellm_params:
+      model: github_copilot/gpt-5-mini
+  
+  # xAI Grok model
+  - model_name: copilot-grok-code-fast
+    litellm_params:
+      model: github_copilot/grok-code-fast-1
+  
+  # Anthropic Claude model
+  - model_name: copilot-claude-haiku-4.5
+    litellm_params:
+      model: github_copilot/claude-haiku-4.5
+
+# Proxy server settings
+server:
+  host: 0.0.0.0
+  port: 4000
+
+# Note: Requires GITHUB_TOKEN env var or device auth flow
+# See: https://docs.litellm.ai/docs/providers/github_copilot
